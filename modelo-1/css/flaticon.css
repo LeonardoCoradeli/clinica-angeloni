@@ -1,0 +1,20 @@
+/* Mapeamento dos ícones Flaticon originais para Font Awesome 6 Free */
+[class^="flaticon-"]:before, [class*=" flaticon-"]:before,
+[class^="flaticon-"]:after, [class*=" flaticon-"]:after {
+  font-family: "Font Awesome 6 Free";
+  font-style: normal;
+  font-weight: 900;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.flaticon-stethoscope:before { content: "\f0f1"; }
+.flaticon-pet:before { content: "\f1b0"; }
+.flaticon-cat:before { content: "\f6be"; }
+.flaticon-house:before { content: "\f015"; }
+.flaticon-veterinary:before { content: "\f21e"; }
+.flaticon-dog-training:before { content: "\f6d3"; }
+.flaticon-dog:before { content: "\f6d3"; }

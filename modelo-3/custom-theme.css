@@ -1,0 +1,234 @@
+/* Paleta oficial extraída do logo da Clínica Veterinária Angeloni */
+:root {
+  --brand-primary: #7F2982;
+  --brand-secondary: #EAB338;
+  --brand-dark: #2B0B2D;
+  --brand-soft: #FAF4FB;
+  --primary-color: #7F2982;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section[id], footer[id] {
+  scroll-margin-top: 90px;
+}
+
+.navbar-brand img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.navbar-brand,
+.navbar-brand strong {
+  color: var(--brand-primary) !important;
+}
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-item.active .nav-link {
+  color: var(--brand-primary) !important;
+}
+
+/* Hero redesenhado: centralizado, sem caixa branca no canto, com overlay legível */
+.hero {
+  position: relative;
+}
+.hero .carousel-item {
+  position: relative;
+}
+.hero .carousel-item img {
+  height: 560px;
+  width: 100%;
+  object-fit: cover;
+}
+.hero .carousel-item::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(43, 11, 45, 0.80) 0%, rgba(127, 41, 130, 0.56) 100%);
+}
+.heroText {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  background: transparent !important;
+  padding: 2rem 1.25rem !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  align-items: center !important;
+  text-align: center !important;
+  z-index: 5 !important;
+}
+.heroText h1 {
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  max-width: 780px;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
+}
+.heroText p {
+  color: #f3e8f4 !important;
+  max-width: 680px;
+  font-size: 1.08rem;
+}
+.heroText .btn-hero-gold {
+  background: var(--brand-secondary) !important;
+  color: #1f1221 !important;
+  border: 0 !important;
+  font-weight: 700 !important;
+  padding: 12px 24px;
+  border-radius: 999px;
+  text-decoration: none;
+}
+.heroText .btn-hero-gold:hover {
+  background: #d89f22 !important;
+}
+.heroText .btn-hero-outline {
+  border: 2px solid #ffffff !important;
+  color: #ffffff !important;
+  font-weight: 600 !important;
+  padding: 10px 22px;
+  border-radius: 999px;
+  text-decoration: none;
+  background: rgba(43, 11, 45, 0.35);
+}
+.heroText .btn-hero-outline:hover {
+  background: #ffffff !important;
+  color: var(--brand-dark) !important;
+}
+
+/* Destaque nota 5,0 */
+.featured-number {
+  color: var(--brand-primary) !important;
+}
+
+/* Nossos Serviços — caixas polidas + bolinhas com ícones visíveis */
+.timeline-nodes .timeline-content {
+  border-radius: 14px !important;
+  overflow: hidden;
+  border: 1px solid #ead8ec !important;
+  box-shadow: 0 8px 24px rgba(43, 11, 45, 0.07) !important;
+  padding: 0 !important;
+}
+.timeline-nodes .timeline-content h3 {
+  background: var(--brand-primary) !important;
+  color: #ffffff !important;
+  padding: 14px 20px !important;
+  margin: 0 !important;
+  font-size: 1.12rem !important;
+  font-weight: 700 !important;
+}
+.timeline-nodes .timeline-content p,
+.timeline-nodes .timeline-content ul {
+  padding: 14px 20px 16px !important;
+  margin: 0 !important;
+  color: #334155 !important;
+  font-size: 0.95rem !important;
+  line-height: 1.55;
+}
+.timeline-icons {
+  background: transparent !important;
+  border: none !important;
+  width: auto !important;
+  height: auto !important;
+  border-radius: 0 !important;
+}
+.timeline-icon {
+  color: var(--brand-primary) !important;
+  font-size: 1.65rem !important;
+  line-height: 80px !important;
+  display: block !important;
+  text-align: center !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  width: auto !important;
+  height: 80px !important;
+}
+.timeline-date time {
+  color: var(--brand-primary) !important;
+  font-weight: 700 !important;
+  font-size: 1.25rem !important;
+}
+
+/* Seção Avaliações Reais */
+#reviews {
+  background: var(--brand-soft);
+  padding: 4.5rem 0 !important;
+}
+.review-box {
+  background: #ffffff;
+  border: 1px solid #ead8ec;
+  border-radius: 14px;
+  padding: 22px;
+  height: 100%;
+  box-shadow: 0 6px 18px rgba(43, 11, 45, 0.05);
+}
+.review-stars {
+  color: var(--brand-secondary);
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+}
+
+/* Formulário WhatsApp nítido e fácil de preencher */
+.booking-form {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 2rem !important;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+}
+.booking-form label {
+  display: block;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 6px;
+}
+.booking-form .form-control {
+  background: #ffffff !important;
+  border: 1.5px solid #cbd5e1 !important;
+  border-radius: 10px !important;
+  padding: 12px 15px !important;
+  color: #0f172a !important;
+  margin-top: 0 !important;
+  margin-bottom: 14px !important;
+}
+.booking-form .form-control::placeholder {
+  color: #94a3b8 !important;
+}
+.booking-form .form-control:focus {
+  border-color: var(--brand-primary) !important;
+  box-shadow: 0 0 0 3px rgba(127, 41, 130, 0.14) !important;
+}
+#submit-button {
+  background: var(--brand-primary) !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  border: 0 !important;
+  border-radius: 10px !important;
+  padding: 13px 22px !important;
+}
+#submit-button:hover {
+  background: var(--brand-dark) !important;
+}
+
+/* Footer compacto e escuro destacado */
+.site-footer {
+  background: var(--brand-dark) !important;
+  color: #e9dfeb !important;
+  padding: 2.75rem 0 1.75rem !important;
+}
+.site-footer h5 {
+  color: var(--brand-secondary) !important;
+  font-weight: 700;
+}
+.site-footer p,
+.site-footer li,
+.site-footer a {
+  color: #f3edf4 !important;
+}
+.site-footer a:hover {
+  color: var(--brand-secondary) !important;
+}
