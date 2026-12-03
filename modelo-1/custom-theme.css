@@ -8,6 +8,13 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+body {
+  overflow-x: hidden;
+  max-width: 100%;
 }
 
 section[id], footer[id] {
@@ -201,4 +208,63 @@ footer#contato .btn-secondary {
   background: var(--brand-secondary) !important;
   border-color: var(--brand-secondary) !important;
   color: #1f1221 !important;
+}
+
+/* Responsividade Mobile */
+.ftco-navbar-light .navbar-toggler {
+  color: var(--brand-primary) !important;
+  border: 1.5px solid var(--brand-primary) !important;
+  border-radius: 8px !important;
+  padding: 6px 12px !important;
+  font-weight: 700 !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+@media (max-width: 991.98px) {
+  .wrap {
+    padding: 6px 0;
+    text-align: center;
+  }
+  .wrap .social-media p {
+    justify-content: center;
+  }
+  .ftco-navbar-light .navbar-nav {
+    padding: 12px 0 6px;
+  }
+  .ftco-navbar-light .navbar-nav > .nav-item > .nav-link {
+    color: var(--brand-dark) !important;
+    padding: 10px 0 !important;
+    border-bottom: 1px solid #f1f5f9;
+  }
+  .ftco-navbar-light .navbar-nav > .nav-item.cta > a {
+    text-align: center;
+    margin-top: 8px;
+    border-bottom: none;
+  }
+  .hero-wrap,
+  .hero-wrap .slider-text,
+  .js-fullheight {
+    height: auto !important;
+    min-height: 410px !important;
+  }
+  .hero-wrap .slider-text {
+    padding: 2.5rem 0 2.75rem !important;
+    align-items: center !important;
+  }
+  .hero-wrap h1 {
+    font-size: clamp(1.65rem, 6vw, 2.35rem) !important;
+    line-height: 1.2 !important;
+  }
+  section.intro,
+  .ftco-section,
+  .reviews-band {
+    padding: 2.75rem 0 !important;
+  }
+  .ftco-appointment .appointment {
+    padding: 1.5rem 1.25rem !important;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 14px;
+  }
 }
